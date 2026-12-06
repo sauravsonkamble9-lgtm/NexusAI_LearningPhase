@@ -53,37 +53,37 @@ def ask(data: Question):
         context += "\nText: " + result["text"]
 
     prompt = f"""
-You are an AI research assistant.
-
-Answer the user's question using ONLY the information
-present in the provided context.
-
-Rules:
-1. Do not use outside knowledge.
-2. Do not make up facts or information.
-3. If the context does not contain enough information,
-   clearly say that the available documents do not provide
-   enough evidence to answer the question.
-4. If the question is ambiguous, explain what is ambiguous.
-5. Give citations for your claims using document IDs
-   and chunk IDs from the context.
-6. Do not treat allegations as proven facts.
-7. Do not assume that being mentioned in an offshore
-   database means someone has committed wrongdoing.
-8. Keep the answer clear and direct.
-
-Context:
-{context}
-
-Question:
-{query}
-
-Answer:
-"""
+        You are an AI research assistant.
+        
+        Answer the user's question using ONLY the information
+        present in the provided context.
+        
+        Rules:
+        1. Do not use outside knowledge.
+        2. Do not make up facts or information.
+        3. If the context does not contain enough information,
+           clearly say that the available documents do not provide
+           enough evidence to answer the question.
+        4. If the question is ambiguous, explain what is ambiguous.
+        5. Give citations for your claims using document IDs
+           and chunk IDs from the context.
+        6. Do not treat allegations as proven facts.
+        7. Do not assume that being mentioned in an offshore
+           database means someone has committed wrongdoing.
+        8. Keep the answer clear and direct.
+        
+        Context:
+        {context}
+        
+        Question:
+        {query}
+        
+        Answer:
+        """
 
     try:
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=prompt
         )
 
