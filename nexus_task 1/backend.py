@@ -3,6 +3,7 @@ import os
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from google import genai
+
 from retriever import search
 
 
@@ -18,68 +19,127 @@ client = genai.Client(api_key=api_key)
 
 class Question(BaseModel):
     question: str
+    top_k: int = 5
+    strategy: str = "hybrid"
+
+
+def expand_query(question):
+    prompt = f"""
+    Give 3 different search queries for the following question.
+    They should help retrieve relevant information from documents.
+    Keep the meaning the same.
+    Do not answer the question.
+
+    Question: {question}
+
+    Give only the queries, one per line.
+    """
+
+    try:
+        response = client.models.generate_content(
+            model="gemini-2.5-flash",
+            contents=prompt
+        )
+
+        text = response.text.strip()
+        queries = []
+
+        for line in text.split("\n"):
+            line = line.strip()
+
+            if line:
+                line = line.lstrip("0123456789.-) ")
+                if line:
+                    queries.append(line)
+
+        return [question] + queries[:3]
+
+    except Exception:
+        
+        return [question]
 
 
 @app.get("/")
 def home():
-    return {"message": "NexusAI backend is running"}
+    return {"message": "Research Assistant API is running"}
 
 
 @app.post("/ask")
 def ask(data: Question):
 
-    query = data.question.strip()
+    question = data.question.strip()
 
-    if query == "":
+    if not question:
         raise HTTPException(status_code=400, detail="Question cannot be empty")
 
-    results = search(query, 5)
+    if data.top_k < 1 or data.top_k > 15:
+        raise HTTPException(
+            status_code=400,
+            detail="top_k must be between 1 and 15"
+        )
+
+    if data.strategy not in ["hybrid", "semantic", "keyword"]:
+        raise HTTPException(
+            status_code=400,
+            detail="Strategy must be hybrid, semantic or keyword"
+        )
+
+   
+    queries = expand_query(question)
+
+    
+    try:
+        results = search(
+            question,
+            queries=queries,
+            k=data.top_k,
+            strategy=data.strategy
+        )
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
 
     if len(results) == 0:
         return {
-            "answer": "I could not find relevant information in the provided documents.",
-            "evidence": []
+            "answer": "I could not find relevant information in the documents.",
+            "evidence": [],
+            "queries": queries
         }
 
+    
     context = ""
 
-    for result in results:
+    for i, result in enumerate(results):
+        metadata = result["metadata"]
 
-        meta = result["metadata"]
+        context += f"""
+        Chunk {i + 1}
+        Document ID: {metadata.get('document_id', 'Unknown')}
+        Chunk ID: {metadata.get('chunk_id', 'Unknown')}
+        Title: {metadata.get('title', 'Unknown')}
+        Text: {result['text']}
 
-        context += "\n\nDocument ID: " + str(meta.get("document_id", "Unknown"))
-        context += "\nChunk ID: " + str(meta.get("chunk_id", "Unknown"))
-        context += "\nTitle: " + str(meta.get("title", "Unknown"))
-        context += "\nText: " + result["text"]
+        """
 
     prompt = f"""
-        You are an AI research assistant.
-        
-        Answer the user's question using ONLY the information
-        present in the provided context.
-        
-        Rules:
-        1. Do not use outside knowledge.
-        2. Do not make up facts or information.
-        3. If the context does not contain enough information,
-           clearly say that the available documents do not provide
-           enough evidence to answer the question.
-        4. If the question is ambiguous, explain what is ambiguous.
-        5. Give citations for your claims using document IDs
-           and chunk IDs from the context.
-        6. Do not treat allegations as proven facts.
-        7. Do not assume that being mentioned in an offshore
-           database means someone has committed wrongdoing.
-        8. Keep the answer clear and direct.
-        
-        Context:
-        {context}
-        
-        Question:
-        {query}
-        
-        Answer:
-        """
+    You are a research assistant answering questions using the provided documents.
+
+    Answer the question using only the context below.
+
+    Rules:
+    1. Do not use outside knowledge.
+    2. If the context does not contain enough information, clearly say that the documents do not provide enough information.
+    3. If the question is ambiguous, mention what is unclear.
+    4. Mention the document ID and chunk ID when using information from a source.
+    5. Do not present allegations as proven facts.
+    6. Do not make up facts or sources.
+    7. Give a clear answer instead of repeating the context.
+
+    Context:
+    {context}
+
+    Question:
+    {question}
+    """
 
     try:
         response = client.models.generate_content(
@@ -90,24 +150,27 @@ def ask(data: Question):
         answer = response.text
 
     except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+        raise HTTPException(status_code=500, detail=f"Gemini error: {str(e)}")
 
+  
     evidence = []
 
     for result in results:
-
-        meta = result["metadata"]
+        metadata = result["metadata"]
 
         evidence.append({
-            "document_id": meta.get("document_id", "Unknown"),
-            "chunk_id": meta.get("chunk_id", "Unknown"),
-            "title": meta.get("title", "Unknown"),
             "text": result["text"],
-            "score": result["score"],
-            "source_urls": meta.get("source_urls", "")
+            "document_id": metadata.get("document_id"),
+            "chunk_id": metadata.get("chunk_id"),
+            "title": metadata.get("title"),
+            "source_urls": metadata.get("source_urls"),
+            "rerank_score": result.get("rerank_score")
         })
 
     return {
         "answer": answer,
-        "evidence": evidence
+        "evidence": evidence,
+        "queries": queries,
+        "strategy": data.strategy,
+        "top_k": data.top_k
     }
