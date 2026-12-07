@@ -1,0 +1,533 @@
+[
+    {
+        "chunk_id": "doc001_chunk_0",
+        "document_id": "doc001",
+        "document_name": "Panama Papers Investigation Overview",
+        "document_type": "overview",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/about-the-investigation/ | https://www.icij.org/investigations/panama-papers/",
+        "text": "Document ID: doc001 Title: Panama Papers Investigation Overview Document Type: overview Reference Date: 2016-04-03 The Panama Papers was a cross-border investigative project based on a large collection of confidential records from the Panamanian law firm Mossack Fonseca. The International Consortium of Investigative Journalists (ICIJ), Süddeutsche Zeitung and more than 100 media partners analyzed the material. The leak contained 11.5 million files and exposed offshore connections involving politicians, public officials, business figures and other people in many countries"
+    },
+    {
+        "chunk_id": "doc001_chunk_1",
+        "document_id": "doc001",
+        "document_name": "Panama Papers Investigation Overview",
+        "document_type": "overview",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/about-the-investigation/ | https://www.icij.org/investigations/panama-papers/",
+        "text": ". The project examined how offshore companies and other structures can be used to hold assets, obscure ownership and move money. The reporting did not mean that every offshore entity or every person named had committed wrongdoing. Offshore structures can have legitimate uses; allegations and findings must be assessed individually and with evidence. The investigation became notable both for its subject matter and for the scale of international collaboration needed to analyze the records. Its reporting led to public scrutiny, political consequences and inquiries in multiple countries"
+    },
+    {
+        "chunk_id": "doc001_chunk_2",
+        "document_id": "doc001",
+        "document_name": "Panama Papers Investigation Overview",
+        "document_type": "overview",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/about-the-investigation/ | https://www.icij.org/investigations/panama-papers/",
+        "text": ". Its reporting led to public scrutiny, political consequences and inquiries in multiple countries. Source: ICIJ, “About the investigation: The Panama Papers.” Source URLs: https://www.icij.org/investigations/panama-papers/about-the-investigation/ https://www.icij.org/investigations/panama-papers/"
+    },
+    {
+        "chunk_id": "doc002_chunk_0",
+        "document_id": "doc002",
+        "document_name": "What Was in the Panama Papers Leak?",
+        "document_type": "dataset_scope",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/ | https://www.icij.org/investigations/panama-papers/about-the-investigation/",
+        "text": "Document ID: doc002 Title: What Was in the Panama Papers Leak? Document Type: dataset_scope Reference Date: 2016-04-03 The leaked material included emails, memos, contracts, spreadsheets, banking records and other internal documents. The core leak contained more than 11.5 million files, totaling approximately 2.6 terabytes, and covered records spanning nearly four decades, from 1977 through the end of 2015. ICIJ reporting described more than 214,000 offshore entities connected to people and organizations in more than 200 countries and territories. The records were associated with 21 offshore jurisdictions"
+    },
+    {
+        "chunk_id": "doc002_chunk_1",
+        "document_id": "doc002",
+        "document_name": "What Was in the Panama Papers Leak?",
+        "document_type": "dataset_scope",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/ | https://www.icij.org/investigations/panama-papers/about-the-investigation/",
+        "text": ". The records were associated with 21 offshore jurisdictions. The files offered evidence about the incorporation and administration of offshore structures, and helped reporters trace connections among entities, intermediaries and clients. The original leak was not a simple ready-made database: the material included different file formats and required data organization, analysis, collaboration and verification. The figures quoted here describe the Panama Papers investigation and should not be confused with the broader Offshore Leaks Database, which later combined several investigations"
+    },
+    {
+        "chunk_id": "doc002_chunk_2",
+        "document_id": "doc002",
+        "document_name": "What Was in the Panama Papers Leak?",
+        "document_type": "dataset_scope",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/ | https://www.icij.org/investigations/panama-papers/about-the-investigation/",
+        "text": ". Source: ICIJ, “Explore the Panama Papers Key Figures” and “About the investigation.” Source URLs: https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/ https://www.icij.org/investigations/panama-papers/about-the-investigation/"
+    },
+    {
+        "chunk_id": "doc003_chunk_0",
+        "document_id": "doc003",
+        "document_name": "Mossack Fonseca: Firm and Offshore Services",
+        "document_type": "firm_profile",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/ | https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/",
+        "text": "Document ID: doc003 Title: Mossack Fonseca: Firm and Offshore Services Document Type: firm_profile Reference Date: 2016-04-03 Mossack Fonseca was a Panama-headquartered law firm that specialized in incorporating and administering offshore companies, trusts and foundations. ICIJ reporting describes the firm as a major provider of offshore entities and examines how its corporate structures and intermediary relationships were used by clients seeking financial privacy. The firm operated internationally and worked with banks, lawyers, accountants, company incorporators and other intermediaries. These intermediaries often acted between the firm and the ultimate clients"
+    },
+    {
+        "chunk_id": "doc003_chunk_1",
+        "document_id": "doc003",
+        "document_name": "Mossack Fonseca: Firm and Offshore Services",
+        "document_type": "firm_profile",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/ | https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/",
+        "text": ". These intermediaries often acted between the firm and the ultimate clients. The Panama Papers exposed internal records that allowed journalists to examine how the firm handled client relationships and company formation. The presence of an offshore company does not itself establish illegal conduct. The investigative concern in the reporting was the use of secrecy structures in cases involving alleged tax evasion, corruption, money laundering or concealment of ownership, and whether service providers complied with due-diligence requirements. Source: ICIJ Panama Papers investigation overview and key-figures methodology"
+    },
+    {
+        "chunk_id": "doc003_chunk_2",
+        "document_id": "doc003",
+        "document_name": "Mossack Fonseca: Firm and Offshore Services",
+        "document_type": "firm_profile",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/ | https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/",
+        "text": ". Source: ICIJ Panama Papers investigation overview and key-figures methodology. Source URLs: https://www.icij.org/investigations/panama-papers/ https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/"
+    },
+    {
+        "chunk_id": "doc004_chunk_0",
+        "document_id": "doc004",
+        "document_name": "Intermediaries and the Offshore Company Network",
+        "document_type": "intermediaries",
+        "reference_date": "2017-01-31",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/",
+        "text": "Document ID: doc004 Title: Intermediaries and the Offshore Company Network Document Type: intermediaries Reference Date: 2017-01-31 ICIJ’s analysis of the Panama Papers found that Mossack Fonseca worked with more than 14,000 banks, law firms, company incorporators and other middlemen to establish companies, foundations and trusts for customers. Intermediaries were important because they connected clients to the offshore service provider and could help arrange corporate structures. The firm’s internal client database categorized intermediaries by country. ICIJ used those categories when analyzing the network"
+    },
+    {
+        "chunk_id": "doc004_chunk_1",
+        "document_id": "doc004",
+        "document_name": "Intermediaries and the Offshore Company Network",
+        "document_type": "intermediaries",
+        "reference_date": "2017-01-31",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/",
+        "text": ". ICIJ used those categories when analyzing the network. The leak illustrates why an offshore-company investigation often involves multiple layers: the entity, its directors or shareholders, the service provider, and the intermediary that introduced or represented the client. The existence of an intermediary relationship is a factual connection, not proof of criminality. Investigators must distinguish documented roles from assumptions about intent or beneficial ownership. Source: ICIJ, “Explore the Panama Papers Key Figures.” Source URLs: https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/"
+    },
+    {
+        "chunk_id": "doc005_chunk_0",
+        "document_id": "doc005",
+        "document_name": "Banks and Shell Companies in the Panama Papers",
+        "document_type": "bank_connections",
+        "reference_date": "2016-04-04",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160404-banks-lawyers-hide-assets/",
+        "text": "Document ID: doc005 Title: Banks and Shell Companies in the Panama Papers Document Type: bank_connections Reference Date: 2016-04-04 ICIJ reported that more than 500 banks, their subsidiaries and branches registered nearly 15,600 shell companies through Mossack Fonseca. Many of these companies were created from the 1990s onward. HSBC entities accounted for more than 2,300 registrations in the analysis; UBS accounted for more than 1,100. Other named banks included Société Générale, Credit Suisse, Royal Bank of Canada and Commerzbank. The report described a relationship between UBS and Mossack Fonseca in which bank customers sought offshore companies and the law firm created them"
+    },
+    {
+        "chunk_id": "doc005_chunk_1",
+        "document_id": "doc005",
+        "document_name": "Banks and Shell Companies in the Panama Papers",
+        "document_type": "bank_connections",
+        "reference_date": "2016-04-04",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160404-banks-lawyers-hide-assets/",
+        "text": ". It also described disagreement over responsibility for identifying the beneficial owners behind companies connected with accounts. These figures and descriptions are specific to ICIJ’s analysis of the leaked records. The report also discusses prior U.S. enforcement actions involving banks, but those events should be kept distinct from what the Panama Papers documents themselves establish. Source: ICIJ, “Global Banks Team with Law Firms To Help the Wealthy Hide Assets.” Source URLs: https://www.icij.org/investigations/panama-papers/20160404-banks-lawyers-hide-assets/"
+    },
+    {
+        "chunk_id": "doc006_chunk_0",
+        "document_id": "doc006",
+        "document_name": "UBS and Mossack Fonseca: Due-Diligence Dispute",
+        "document_type": "ubs_case",
+        "reference_date": "2016-04-04",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160404-banks-lawyers-hide-assets/",
+        "text": "Document ID: doc006 Title: UBS and Mossack Fonseca: Due-Diligence Dispute Document Type: ubs_case Reference Date: 2016-04-04 ICIJ’s bank investigation describes a dispute between UBS and Mossack Fonseca concerning offshore shell companies connected to UBS customers. The article recounts that UBS wanted to move away from setting up companies for customers in 2010 amid regulatory pressure. In a meeting in Zurich, the parties disagreed about which organization was responsible for identifying the owners of shell companies associated with secret accounts. Mossack Fonseca employee Dieter Buchholz said the firm lacked information about some owners because the bank had not supplied it"
+    },
+    {
+        "chunk_id": "doc006_chunk_1",
+        "document_id": "doc006",
+        "document_name": "UBS and Mossack Fonseca: Due-Diligence Dispute",
+        "document_type": "ubs_case",
+        "reference_date": "2016-04-04",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160404-banks-lawyers-hide-assets/",
+        "text": ". UBS executive Patrick Küng reportedly challenged the law firm’s compliance with Swiss anti-money-laundering requirements. The article draws on emails and internal records in the leak. The case is useful for studying accountability across service-provider relationships: banks, law firms and intermediaries may each have compliance responsibilities. A RAG answer should attribute claims to the article and avoid treating a dispute or allegation as a final legal determination. Source: ICIJ, “Global Banks Team with Law Firms To Help the Wealthy Hide Assets.” Source URLs: https://www.icij.org/investigations/panama-papers/20160404-banks-lawyers-hide-assets/"
+    },
+    {
+        "chunk_id": "doc007_chunk_0",
+        "document_id": "doc007",
+        "document_name": "Iceland: Sigmundur Davíð Gunnlaugsson and Wintris",
+        "document_type": "iceland_case",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160403-iceland-prime-minister/ | https://www.icij.org/investigations/panama-papers/where-are-they-now-2023/",
+        "text": "Document ID: doc007 Title: Iceland: Sigmundur Davíð Gunnlaugsson and Wintris Document Type: iceland_case Reference Date: 2016-04-03 ICIJ’s Panama Papers reporting identified Wintris Inc., an offshore company in the British Virgin Islands created in 2007, in connection with Icelandic prime minister Sigmundur Davíð Gunnlaugsson and his wife. The reporting described the company as holding claims connected to Icelandic banks and noted that the prime minister had not disclosed the interest in the manner questioned by the investigation. The revelations became politically significant in Iceland. The story drew public attention and was followed by protests and the prime minister’s resignation"
+    },
+    {
+        "chunk_id": "doc007_chunk_1",
+        "document_id": "doc007",
+        "document_name": "Iceland: Sigmundur Davíð Gunnlaugsson and Wintris",
+        "document_type": "iceland_case",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160403-iceland-prime-minister/ | https://www.icij.org/investigations/panama-papers/where-are-they-now-2023/",
+        "text": ". The story drew public attention and was followed by protests and the prime minister’s resignation. Later ICIJ retrospective reporting describes the resignation as one of the immediate political consequences of the Panama Papers. This document summarizes the reporting, not a complete legal record. When answering questions, distinguish the company’s reported ownership/connection, the disclosure issue, political consequences, and any separate legal finding. Source: ICIJ, “Iceland’s Prime Minister Ducks Question But the Answer Catches Up with Him”; ICIJ retrospective"
+    },
+    {
+        "chunk_id": "doc007_chunk_2",
+        "document_id": "doc007",
+        "document_name": "Iceland: Sigmundur Davíð Gunnlaugsson and Wintris",
+        "document_type": "iceland_case",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160403-iceland-prime-minister/ | https://www.icij.org/investigations/panama-papers/where-are-they-now-2023/",
+        "text": ". Source URLs: https://www.icij.org/investigations/panama-papers/20160403-iceland-prime-minister/ https://www.icij.org/investigations/panama-papers/where-are-they-now-2023/"
+    },
+    {
+        "chunk_id": "doc008_chunk_0",
+        "document_id": "doc008",
+        "document_name": "Russia: Offshore Network Reported Around Sergey Roldugin",
+        "document_type": "russia_case",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160403-putin-russia-offshore-network/",
+        "text": "Document ID: doc008 Title: Russia: Offshore Network Reported Around Sergey Roldugin Document Type: russia_case Reference Date: 2016-04-03 ICIJ’s reporting described offshore financial transactions involving companies associated with cellist Sergey Roldugin and people connected to Russian President Vladimir Putin. The investigation reported that records showed a network of transactions involving offshore companies and banks, and said the network had moved at least $2 billion. The article described Roldugin as a close friend of Putin and reported that companies linked to the cellist received payments and were involved in transactions with other companies"
+    },
+    {
+        "chunk_id": "doc008_chunk_1",
+        "document_id": "doc008",
+        "document_name": "Russia: Offshore Network Reported Around Sergey Roldugin",
+        "document_type": "russia_case",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160403-putin-russia-offshore-network/",
+        "text": ". It also discussed the possibility, suggested by the records and reporting, that Roldugin acted as a front for other people. Roldugin did not respond to detailed questions in the article; Kremlin spokesperson Dmitry Peskov rejected the reporting and characterized it as an attack. Careful wording is essential: the article reports connections and investigative conclusions, while Putin’s name was not found in the Mossack Fonseca files discussed. The dataset does not treat these reports as court findings"
+    },
+    {
+        "chunk_id": "doc008_chunk_2",
+        "document_id": "doc008",
+        "document_name": "Russia: Offshore Network Reported Around Sergey Roldugin",
+        "document_type": "russia_case",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160403-putin-russia-offshore-network/",
+        "text": ". The dataset does not treat these reports as court findings. Source: ICIJ, “All Putin’s Men: Secret Records Reveal Money Network Tied to Russian Leader.” Source URLs: https://www.icij.org/investigations/panama-papers/20160403-putin-russia-offshore-network/"
+    },
+    {
+        "chunk_id": "doc009_chunk_0",
+        "document_id": "doc009",
+        "document_name": "United Kingdom: Ian Cameron and Blairmore Holdings",
+        "document_type": "uk_case",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://offshoreleaks.icij.org/stories/ian-cameron",
+        "text": "Document ID: doc009 Title: United Kingdom: Ian Cameron and Blairmore Holdings Document Type: uk_case Reference Date: 2016-04-03 ICIJ’s Offshore Leaks profile says Ian Cameron, father of then-British prime minister David Cameron, helped create and develop Blairmore Holdings Inc. in Panama in 1982 and was involved with the investment fund until his death in 2010. The profile notes that although he did not appear as a director until 1989, a 2006 prospectus described him as instrumental in the company’s formation in the early 1980s. This profile provides an example of a family connection appearing in offshore reporting"
+    },
+    {
+        "chunk_id": "doc009_chunk_1",
+        "document_id": "doc009",
+        "document_name": "United Kingdom: Ian Cameron and Blairmore Holdings",
+        "document_type": "uk_case",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://offshoreleaks.icij.org/stories/ian-cameron",
+        "text": ". This profile provides an example of a family connection appearing in offshore reporting. The fact that Ian Cameron was connected to the fund is distinct from claims about David Cameron’s own actions. The corpus should not conflate relatives or infer misconduct from the existence of a company. Source: ICIJ Offshore Leaks Database, “Ian Cameron” profile. Source URLs: https://offshoreleaks.icij.org/stories/ian-cameron"
+    },
+    {
+        "chunk_id": "doc010_chunk_0",
+        "document_id": "doc010",
+        "document_name": "Mossack Fonseca’s Client-Identification Scramble",
+        "document_type": "compliance_after_leak",
+        "reference_date": "2018-06-20",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/new-panama-papers-leak-reveals-mossack-fonsecas-chaotic-scramble/",
+        "text": "Document ID: doc010 Title: Mossack Fonseca’s Client-Identification Scramble Document Type: compliance_after_leak Reference Date: 2018-06-20 A later leak of internal Mossack Fonseca records described the firm’s efforts to identify clients after the Panama Papers disclosures. The article says that after the firm learned of the data breach, employees contacted banks, accountants and lawyers who had introduced clients, trying to fill gaps in client records. ICIJ reported that the documents showed the firm could not identify the owners of many companies. The article gave examples of gaps in ownership identification among active companies in the British Virgin Islands and Panama"
+    },
+    {
+        "chunk_id": "doc010_chunk_1",
+        "document_id": "doc010",
+        "document_name": "Mossack Fonseca’s Client-Identification Scramble",
+        "document_type": "compliance_after_leak",
+        "reference_date": "2018-06-20",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/new-panama-papers-leak-reveals-mossack-fonsecas-chaotic-scramble/",
+        "text": ". These gaps raised concerns about compliance with know-your-client and due-diligence rules, and could create legal and operational risks for the firm. The article also describes how intermediaries reacted to repeated requests for identity documents and how the firm’s client relationships deteriorated during the fallout. Source: ICIJ, “New Panama Papers Leak Reveals Firm’s Chaotic Scramble to Identify Clients, Save Business Amid Global Fallout.” Source URLs: https://www.icij.org/investigations/panama-papers/new-panama-papers-leak-reveals-mossack-fonsecas-chaotic-scramble/"
+    },
+    {
+        "chunk_id": "doc011_chunk_0",
+        "document_id": "doc011",
+        "document_name": "How the Panama Papers Investigation Was Organized",
+        "document_type": "journalism_method",
+        "reference_date": "2026-03-31",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/the-story-that-rocked-the-world-ten-years-of-the-panama-papers-part-1/",
+        "text": "Document ID: doc011 Title: How the Panama Papers Investigation Was Organized Document Type: journalism_method Reference Date: 2026-03-31 The Panama Papers investigation began after German investigative reporter Bastian Obermayer received a message from a source offering data. The source requested encrypted communication, avoided face-to-face meetings and warned that disclosure could endanger them. The files were shared with Süddeutsche Zeitung and then with ICIJ and its network of partner journalists. The records included emails, memos, contracts, spreadsheets and other material. Their volume and international relevance meant the investigation could not be handled by one newsroom alone"
+    },
+    {
+        "chunk_id": "doc011_chunk_1",
+        "document_id": "doc011",
+        "document_name": "How the Panama Papers Investigation Was Organized",
+        "document_type": "journalism_method",
+        "reference_date": "2026-03-31",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/the-story-that-rocked-the-world-ten-years-of-the-panama-papers-part-1/",
+        "text": ". ICIJ and partners built a collaborative reporting effort to analyze the leak, verify findings and publish stories across countries. The project is an example of collaborative investigative journalism: shared data analysis, coordination across news organizations, and local reporting to investigate global financial systems. The source emphasizes the scale of the leak and the need for cooperation. Source: ICIJ, “The story that rocked the world: Ten years of the Panama Papers, part 1.” Source URLs: https://www.icij.org/investigations/panama-papers/the-story-that-rocked-the-world-ten-years-of-the-panama-papers-part-1/"
+    },
+    {
+        "chunk_id": "doc012_chunk_0",
+        "document_id": "doc012",
+        "document_name": "ICIJ Offshore Leaks Database: Scope and Cautions",
+        "document_type": "database_scope",
+        "reference_date": "2022-05-03",
+        "source_urls": "https://offshoreleaks.icij.org/pages/about | https://offshoreleaks.icij.org/pages/data | https://offshoreleaks.icij.org/pages/faq",
+        "text": "Document ID: doc012 Title: ICIJ Offshore Leaks Database: Scope and Cautions Document Type: database_scope Reference Date: 2022-05-03 The ICIJ Offshore Leaks Database combines records from five investigations: Offshore Leaks, Panama Papers, Bahamas Leaks, Paradise Papers and Pandora Papers. It contains more than 810,000 offshore entities and information about people and companies in more than 200 countries and territories. The data covers more than 80 years, with different investigations having different cut-off dates. The database is a structured representation of connections among entities, officers, intermediaries and addresses"
+    },
+    {
+        "chunk_id": "doc012_chunk_1",
+        "document_id": "doc012",
+        "document_name": "ICIJ Offshore Leaks Database: Scope and Cautions",
+        "document_type": "database_scope",
+        "reference_date": "2022-05-03",
+        "source_urls": "https://offshoreleaks.icij.org/pages/about | https://offshoreleaks.icij.org/pages/data | https://offshoreleaks.icij.org/pages/faq",
+        "text": ". It is not the full raw leak: ICIJ says it does not disclose all raw documents or all personal information. The dataset may contain duplicate or similar names, and inclusion is not an accusation or proof of wrongdoing. Users should verify identities using additional details and consider the time period associated with a record. This source is especially useful for understanding why the structured database is more suitable for graph exploration than a beginner text-RAG corpus. Source: ICIJ Offshore Leaks Database “About,” “Data Sources,” and FAQ. Source URLs: https://offshoreleaks.icij.org/pages/about https://offshoreleaks.icij.org/pages/data https://offshoreleaks.icij.org/pages/faq"
+    },
+    {
+        "chunk_id": "doc013_chunk_0",
+        "document_id": "doc013",
+        "document_name": "Offshore Entities: Interpreting Connections Carefully",
+        "document_type": "concepts",
+        "reference_date": "2022-05-03",
+        "source_urls": "https://offshoreleaks.icij.org/pages/about | https://offshoreleaks.icij.org/pages/faq",
+        "text": "Document ID: doc013 Title: Offshore Entities: Interpreting Connections Carefully Document Type: concepts Reference Date: 2022-05-03 An offshore entity is a company, trust or other legal structure incorporated or registered outside the jurisdiction where its owners or activities may be based. Such structures can have legitimate purposes, including business operations, investment, estate planning or cross-border administration. They can also be used to obscure ownership or facilitate improper activity. Investigative databases often show relationships such as officer, shareholder, beneficial owner, intermediary or registered address"
+    },
+    {
+        "chunk_id": "doc013_chunk_1",
+        "document_id": "doc013",
+        "document_name": "Offshore Entities: Interpreting Connections Carefully",
+        "document_type": "concepts",
+        "reference_date": "2022-05-03",
+        "source_urls": "https://offshoreleaks.icij.org/pages/about | https://offshoreleaks.icij.org/pages/faq",
+        "text": ". A connection in a database should be read according to its stated role and date. It does not automatically mean that a person controlled every connected entity, participated in every transaction, or committed a crime. Names may be duplicated or ambiguous, so identity matching should use supporting attributes rather than name alone. The ICIJ database itself warns users to confirm identities and not infer wrongdoing from inclusion. Source: ICIJ Offshore Leaks Database “About” and “FAQ.” Source URLs: https://offshoreleaks.icij.org/pages/about https://offshoreleaks.icij.org/pages/faq"
+    },
+    {
+        "chunk_id": "doc014_chunk_0",
+        "document_id": "doc014",
+        "document_name": "Panama Papers: Reported Political and Public-Official Connections",
+        "document_type": "political_connections",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/ | https://www.icij.org/investigations/panama-papers/about-the-investigation/",
+        "text": "Document ID: doc014 Title: Panama Papers: Reported Political and Public-Official Connections Document Type: political_connections Reference Date: 2016-04-03 ICIJ’s Panama Papers overview reports that the leak revealed offshore holdings connected to 140 politicians and public officials around the world. It named current and former world leaders among the figures appearing in the reporting, including Iceland’s prime minister and Ukraine’s president. The investigation covered people in many countries and involved a range of roles and relationships. A person’s presence in the reporting can reflect different circumstances: ownership, association, family connections, or other documented links"
+    },
+    {
+        "chunk_id": "doc014_chunk_1",
+        "document_id": "doc014",
+        "document_name": "Panama Papers: Reported Political and Public-Official Connections",
+        "document_type": "political_connections",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/ | https://www.icij.org/investigations/panama-papers/about-the-investigation/",
+        "text": ". The type of connection and supporting evidence must be checked in the relevant story. The overview presents the Panama Papers as an investigation into offshore financial secrecy and its use in some cases connected to alleged wrongdoing. It does not establish that all listed officials committed unlawful acts. Source: ICIJ Panama Papers investigation overview and key findings. Source URLs: https://www.icij.org/investigations/panama-papers/ https://www.icij.org/investigations/panama-papers/about-the-investigation/"
+    },
+    {
+        "chunk_id": "doc015_chunk_0",
+        "document_id": "doc015",
+        "document_name": "The Offshore Leaks Database: Five Investigations",
+        "document_type": "investigations_comparison",
+        "reference_date": "2022-05-03",
+        "source_urls": "https://offshoreleaks.icij.org/pages/data | https://offshoreleaks.icij.org/pages/about",
+        "text": "Document ID: doc015 Title: The Offshore Leaks Database: Five Investigations Document Type: investigations_comparison Reference Date: 2022-05-03 The ICIJ Offshore Leaks Database brings together information from five major investigations. Offshore Leaks was the first database release, in 2013. Panama Papers data was added in 2016. Bahamas Leaks was added later in 2016. Paradise Papers data, including Appleby and corporate registries, was incorporated in 2017 and 2018. Pandora Papers records were added in 2021 and 2022. The investigations came from different leaks and service providers, and each has a distinct time coverage"
+    },
+    {
+        "chunk_id": "doc015_chunk_1",
+        "document_id": "doc015",
+        "document_name": "The Offshore Leaks Database: Five Investigations",
+        "document_type": "investigations_comparison",
+        "reference_date": "2022-05-03",
+        "source_urls": "https://offshoreleaks.icij.org/pages/data | https://offshoreleaks.icij.org/pages/about",
+        "text": ". The combined database can be used to explore connections across investigations, but users should check which investigation a record belongs to and the relevant dates. ICIJ states that the database contains more than 810,000 entities and links people and companies across more than 200 countries and territories. It is a partial public representation of the investigative material, not the entire set of leaked files. Source: ICIJ Offshore Leaks Database “Data Sources.” Source URLs: https://offshoreleaks.icij.org/pages/data https://offshoreleaks.icij.org/pages/about"
+    },
+    {
+        "chunk_id": "doc016_chunk_0",
+        "document_id": "doc016",
+        "document_name": "Panama Papers: Global Scope and Jurisdictions",
+        "document_type": "global_scope",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/about-the-investigation/ | https://www.imf.org/external/pubs/ft/scr/2016/cr16337.pdf",
+        "text": "Document ID: doc016 Title: Panama Papers: Global Scope and Jurisdictions The Panama Papers investigation analyzed records connected to Mossack Fonseca, a law firm headquartered in Panama that created offshore entities for clients. The leaked records described entities and relationships spanning many countries and jurisdictions. ICIJ reported that its analysis identified more than 214,000 offshore companies connected to people in more than 200 countries and territories. The files covered 21 offshore jurisdictions and included emails, financial spreadsheets, passports and corporate records"
+    },
+    {
+        "chunk_id": "doc016_chunk_1",
+        "document_id": "doc016",
+        "document_name": "Panama Papers: Global Scope and Jurisdictions",
+        "document_type": "global_scope",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/about-the-investigation/ | https://www.imf.org/external/pubs/ft/scr/2016/cr16337.pdf",
+        "text": ". The incorporation location of an entity did not necessarily match the country where people connected to it lived or operated. ICIJ's reporting and the database therefore describe an international network rather than a set of companies located only in Panama. A 2016 IMF report summarized the jurisdiction distribution of entities in the leak and noted that a large share were incorporated outside Panama, including many in the British Virgin Islands. These figures describe the records examined by journalists and should not be interpreted as proof that every entity or person was involved in illegal activity"
+    },
+    {
+        "chunk_id": "doc016_chunk_2",
+        "document_id": "doc016",
+        "document_name": "Panama Papers: Global Scope and Jurisdictions",
+        "document_type": "global_scope",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/about-the-investigation/ | https://www.imf.org/external/pubs/ft/scr/2016/cr16337.pdf",
+        "text": ". Sources: - ICIJ, About the investigation: https://www.icij.org/investigations/panama-papers/about-the-investigation/ - IMF, Panama: 2016 Article IV Consultation, Box 2: https://www.imf.org/external/pubs/ft/scr/2016/cr16337.pdf"
+    },
+    {
+        "chunk_id": "doc017_chunk_0",
+        "document_id": "doc017",
+        "document_name": "Public Database Release and What It Contains",
+        "document_type": "database_release",
+        "reference_date": "2016-05-09",
+        "source_urls": "https://www.icij.org/inside-icij/2016/05/icij-releases-panama-papers-offshore-company-data/ | https://www.icij.org/investigations/panama-papers/about-the-investigation/",
+        "text": "Document ID: doc017 Title: Public Database Release and What It Contains In May 2016, ICIJ released a searchable database of information from the Panama Papers. The public release included records on nearly 214,000 offshore entities across 21 jurisdictions. It was a selected publication of information, not a release of the entire leaked archive. ICIJ said it did not publish raw documents or personal information en masse. The database contains information about offshore entities and people associated with them, including owners, proxies and intermediaries when records provided those details"
+    },
+    {
+        "chunk_id": "doc017_chunk_1",
+        "document_id": "doc017",
+        "document_name": "Public Database Release and What It Contains",
+        "document_type": "database_release",
+        "reference_date": "2016-05-09",
+        "source_urls": "https://www.icij.org/inside-icij/2016/05/icij-releases-panama-papers-offshore-company-data/ | https://www.icij.org/investigations/panama-papers/about-the-investigation/",
+        "text": ". It does not provide the full contents of the leaked archive, such as bank-account details, email exchanges or financial transactions. The public database is therefore useful for exploring reported corporate relationships, but it cannot answer every question that might be asked about the original files. ICIJ described publication as being in the public interest. It also noted that the public database represented only a fraction of the information contained in the original leak. Users should distinguish the published database from the confidential source material reviewed by journalists"
+    },
+    {
+        "chunk_id": "doc017_chunk_2",
+        "document_id": "doc017",
+        "document_name": "Public Database Release and What It Contains",
+        "document_type": "database_release",
+        "reference_date": "2016-05-09",
+        "source_urls": "https://www.icij.org/inside-icij/2016/05/icij-releases-panama-papers-offshore-company-data/ | https://www.icij.org/investigations/panama-papers/about-the-investigation/",
+        "text": ". Sources: - ICIJ, ICIJ releases Panama Papers offshore company data: https://www.icij.org/inside-icij/2016/05/icij-releases-panama-papers-offshore-company-data/ - ICIJ, About the investigation: https://www.icij.org/investigations/panama-papers/about-the-investigation/"
+    },
+    {
+        "chunk_id": "doc018_chunk_0",
+        "document_id": "doc018",
+        "document_name": "Cross-Border Journalism and Data Analysis",
+        "document_type": "journalism_method",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/about-the-investigation/ | https://www.icij.org/investigations/panama-papers/the-story-that-rocked-the-world-ten-years-of-the-panama-papers-part-1/",
+        "text": "Document ID: doc018 Title: Cross-Border Journalism and Data Analysis The Panama Papers investigation depended on a large international collaboration. Süddeutsche Zeitung received the leaked records and shared them with ICIJ, which organized journalists and media partners to investigate the material. ICIJ's account describes reporters working across countries and languages, while its data and research unit indexed, organized and analyzed the files. The records were large and varied, including emails, spreadsheets, passports and corporate documents"
+    },
+    {
+        "chunk_id": "doc018_chunk_1",
+        "document_id": "doc018",
+        "document_name": "Cross-Border Journalism and Data Analysis",
+        "document_type": "journalism_method",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/about-the-investigation/ | https://www.icij.org/investigations/panama-papers/the-story-that-rocked-the-world-ten-years-of-the-panama-papers-part-1/",
+        "text": ". Organizing and searching this material enabled journalists to identify patterns and relationships, then connect database findings with reporting and other evidence. Collaborative platforms helped reporters communicate and share documents across the project. The investigation illustrates why large leaks can require both technical data work and traditional reporting. A record or database connection may point journalists toward a lead, but contextual investigation is needed before making a claim public"
+    },
+    {
+        "chunk_id": "doc018_chunk_2",
+        "document_id": "doc018",
+        "document_name": "Cross-Border Journalism and Data Analysis",
+        "document_type": "journalism_method",
+        "reference_date": "2016-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/about-the-investigation/ | https://www.icij.org/investigations/panama-papers/the-story-that-rocked-the-world-ten-years-of-the-panama-papers-part-1/",
+        "text": ". Sources: - ICIJ, About the investigation: https://www.icij.org/investigations/panama-papers/about-the-investigation/ - ICIJ, The story that rocked the world: https://www.icij.org/investigations/panama-papers/the-story-that-rocked-the-world-ten-years-of-the-panama-papers-part-1/"
+    },
+    {
+        "chunk_id": "doc019_chunk_0",
+        "document_id": "doc019",
+        "document_name": "Panama Papers Reporting in Africa: Follow-up Findings",
+        "document_type": "regional_followup",
+        "reference_date": "2016-07-25",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/new-panama-papers-series-exposes-secret-deals-africa/",
+        "text": "Document ID: doc019 Title: Panama Papers Reporting in Africa: Follow-up Findings In July 2016, ICIJ and more than a dozen African news organizations published additional Panama Papers reporting. This follow-up work examined corporate secrecy and hidden wealth in African contexts. ICIJ reported new details about a middleman involved in a probe into suspected bribes connected with oil and gas contracts in Algeria. The reporting also described offshore assets, including a yacht and aircraft, belonging to a Nigerian aviation and oil businessman reported to be close to a former oil minister. At the time, some of his assets had reportedly been seized as part of an investigation into oil sales"
+    },
+    {
+        "chunk_id": "doc019_chunk_1",
+        "document_id": "doc019",
+        "document_name": "Panama Papers Reporting in Africa: Follow-up Findings",
+        "document_type": "regional_followup",
+        "reference_date": "2016-07-25",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/new-panama-papers-series-exposes-secret-deals-africa/",
+        "text": ". These were reported investigative findings and allegations; the article does not make every reported association a proven criminal finding. The follow-up demonstrates that the Panama Papers reporting continued after the initial publication. Regional media partnerships added local context and investigated leads that could not be fully explored in the first global release. Source: - ICIJ, New Panama Papers series exposes secret deals in Africa: https://www.icij.org/investigations/panama-papers/new-panama-papers-series-exposes-secret-deals-africa/"
+    },
+    {
+        "chunk_id": "doc020_chunk_0",
+        "document_id": "doc020",
+        "document_name": "Americans Linked to Alleged Financial Misconduct",
+        "document_type": "allegations_case",
+        "reference_date": "2016-05-09",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160509-american-fraudsters-offshore/",
+        "text": "Document ID: doc020 Title: Americans Linked to Alleged Financial Misconduct A May 2016 ICIJ report examined Americans whose names appeared in Mossack Fonseca records and who had been accused of financial misconduct in other proceedings. The report said the files included offshore companies linked to at least 36 Americans accused of serious wrongdoing, including fraud and racketeering. The article discussed cases where the law firm or its compliance staff had identified negative information about a prospective client. It also showed how an offshore-company provider's screening decisions and subsequent client relationships could become part of a broader investigation"
+    },
+    {
+        "chunk_id": "doc020_chunk_1",
+        "document_id": "doc020",
+        "document_name": "Americans Linked to Alleged Financial Misconduct",
+        "document_type": "allegations_case",
+        "reference_date": "2016-05-09",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/20160509-american-fraudsters-offshore/",
+        "text": ". The word “accused” is important: allegations, lawsuits or criminal filings are not interchangeable with convictions. A name appearing in leaked records does not, by itself, prove misconduct. Claims should be attributed to the reporting and evaluated with the status and context of the relevant legal proceedings. Source: - ICIJ, Panama Papers Include Dozens of Americans Tied to Fraud and Financial Misconduct: https://www.icij.org/investigations/panama-papers/20160509-american-fraudsters-offshore/"
+    },
+    {
+        "chunk_id": "doc021_chunk_0",
+        "document_id": "doc021",
+        "document_name": "Tax Recoveries Reported Five Years After Publication",
+        "document_type": "impact_2021",
+        "reference_date": "2021-04-06",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/panama-papers-revenue-recovery-reaches-1-36-billion-as-investigations-continue/",
+        "text": "Document ID: doc021 Title: Tax Recoveries Reported Five Years After Publication In an April 2021 update, ICIJ reported that governments had recouped more than $1.36 billion in back taxes and penalties as a direct result of the Panama Papers. The report said 24 countries had reported official recoveries, while hundreds of proceedings were still ongoing. The figures were based on information reported to ICIJ by authorities and reflected the situation at that time. The investigation's impact extended beyond publication of articles. Authorities in different countries pursued tax assessments, penalties and other proceedings based on information or leads associated with the investigation"
+    },
+    {
+        "chunk_id": "doc021_chunk_1",
+        "document_id": "doc021",
+        "document_name": "Tax Recoveries Reported Five Years After Publication",
+        "document_type": "impact_2021",
+        "reference_date": "2021-04-06",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/panama-papers-revenue-recovery-reaches-1-36-billion-as-investigations-continue/",
+        "text": ". The recovery figure was a snapshot and could change as new cases concluded or governments updated their reporting. This summary does not claim that every recovery arose from the same case or that the amount represents all financial impact. It is a reported aggregate tied to the Panama Papers investigation as of the 2021 article. Source: - ICIJ, Panama Papers revenue recovery reaches $1.36 billion as investigations continue: https://www.icij.org/investigations/panama-papers/panama-papers-revenue-recovery-reaches-1-36-billion-as-investigations-continue/"
+    },
+    {
+        "chunk_id": "doc022_chunk_0",
+        "document_id": "doc022",
+        "document_name": "Tax Recoveries and Impact: Updated Reporting in 2025",
+        "document_type": "impact_2025",
+        "reference_date": "2025-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/hundreds-of-millions-more-dollars-recouped-by-governments-after-icij-investigations/",
+        "text": "Document ID: doc022 Title: Tax Recoveries and Impact: Updated Reporting in 2025 In April 2025, ICIJ published a further account of financial recoveries following its offshore investigations. The article said governments had recouped hundreds of millions of dollars more in back taxes and penalties in recent years. ICIJ's updated tally stood at about $1.3 billion based on information it had received from governments, noting that the total likely understated the impact because some governments had not provided updated information. The report also described differing legal outcomes"
+    },
+    {
+        "chunk_id": "doc022_chunk_1",
+        "document_id": "doc022",
+        "document_name": "Tax Recoveries and Impact: Updated Reporting in 2025",
+        "document_type": "impact_2025",
+        "reference_date": "2025-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/hundreds-of-millions-more-dollars-recouped-by-governments-after-icij-investigations/",
+        "text": ". The report also described differing legal outcomes. It noted that Panama's courts acquitted 28 people, including Mossack Fonseca co-founder Jürgen Mossack, in a money-laundering case connected to allegations involving shell companies in Brazil and Germany. The article emphasizes that accountability outcomes vary across jurisdictions and proceedings. Amounts and legal status should be tied to the publication date and source. Later reporting may revise totals or describe new outcomes, so this document is a historical snapshot of the 2025 update"
+    },
+    {
+        "chunk_id": "doc022_chunk_2",
+        "document_id": "doc022",
+        "document_name": "Tax Recoveries and Impact: Updated Reporting in 2025",
+        "document_type": "impact_2025",
+        "reference_date": "2025-04-03",
+        "source_urls": "https://www.icij.org/investigations/panama-papers/hundreds-of-millions-more-dollars-recouped-by-governments-after-icij-investigations/",
+        "text": ". Source: - ICIJ, Hundreds of millions more dollars recouped by governments after ICIJ investigations: https://www.icij.org/investigations/panama-papers/hundreds-of-millions-more-dollars-recouped-by-governments-after-icij-investigations/"
+    },
+    {
+        "chunk_id": "doc023_chunk_0",
+        "document_id": "doc023",
+        "document_name": "Public Reaction and Political Consequences",
+        "document_type": "public_reaction",
+        "reference_date": "2016-04-06",
+        "source_urls": "https://www.icij.org/inside-icij/2016/05/icij-releases-panama-papers-offshore-company-data/ | https://www.icij.org/investigations/panama-papers/faqs/",
+        "text": "Document ID: doc023 Title: Public Reaction and Political Consequences The Panama Papers publication in April 2016 triggered public and political reactions in several countries. ICIJ reported protests in places including Reykjavik, Malta and London in the days following publication. In Iceland, disclosures concerning Prime Minister Sigmundur Davíð Gunnlaugsson's offshore connection to Wintris prompted political backlash, and he resigned. Public reaction varied by country and by the details reported. The investigation made offshore financial secrecy a prominent public issue and led to scrutiny of politicians, financial institutions, intermediaries and corporate structures"
+    },
+    {
+        "chunk_id": "doc023_chunk_1",
+        "document_id": "doc023",
+        "document_name": "Public Reaction and Political Consequences",
+        "document_type": "public_reaction",
+        "reference_date": "2016-04-06",
+        "source_urls": "https://www.icij.org/inside-icij/2016/05/icij-releases-panama-papers-offshore-company-data/ | https://www.icij.org/investigations/panama-papers/faqs/",
+        "text": ". The consequences should be described specifically rather than assumed to be identical in every country. The presence of a person in the leak, or the creation of an offshore entity, is not automatically evidence of a crime. Reporting on political consequences should distinguish what documents showed, what people or institutions said in response, and what legal or political action actually followed. Sources: - ICIJ, ICIJ releases Panama Papers offshore company data: https://www.icij.org/inside-icij/2016/05/icij-releases-panama-papers-offshore-company-data/ - ICIJ, Panama Papers FAQ: https://www.icij.org/investigations/panama-papers/faqs/"
+    },
+    {
+        "chunk_id": "doc024_chunk_0",
+        "document_id": "doc024",
+        "document_name": "Panama Papers and Other Offshore Leaks Investigations",
+        "document_type": "investigation_comparison",
+        "reference_date": "2022-05-03",
+        "source_urls": "https://offshoreleaks.icij.org/pages/data | https://offshoreleaks.icij.org/pages/about",
+        "text": "Document ID: doc024 Title: Panama Papers and Other Offshore Leaks Investigations The Panama Papers is one investigation associated with Mossack Fonseca records published in 2016. The ICIJ Offshore Leaks Database brings together information from five investigations: Offshore Leaks, Panama Papers, Bahamas Leaks, Paradise Papers and Pandora Papers. The projects involved different leaks, service providers, source records and publication periods. The Panama Papers data came from Mossack Fonseca. Other investigations drew on different providers or sources, including corporate registries and offshore service firms"
+    },
+    {
+        "chunk_id": "doc024_chunk_1",
+        "document_id": "doc024",
+        "document_name": "Panama Papers and Other Offshore Leaks Investigations",
+        "document_type": "investigation_comparison",
+        "reference_date": "2022-05-03",
+        "source_urls": "https://offshoreleaks.icij.org/pages/data | https://offshoreleaks.icij.org/pages/about",
+        "text": ". The combined database is useful for exploring relationships across investigations, but a user must check which investigation and source dataset a record belongs to. A record from Pandora Papers or Paradise Papers should not be described as a Panama Papers record simply because it appears in the same search interface. Dataset labels and provenance are important when building citations or interpreting results. Sources: - ICIJ Offshore Leaks Database, Data Sources: https://offshoreleaks.icij.org/pages/data - ICIJ Offshore Leaks Database, About: https://offshoreleaks.icij.org/pages/about"
+    },
+    {
+        "chunk_id": "doc025_chunk_0",
+        "document_id": "doc025",
+        "document_name": "Offshore Records: Cautions and Verification",
+        "document_type": "verification_cautions",
+        "reference_date": "2022-05-03",
+        "source_urls": "https://offshoreleaks.icij.org/pages/about | https://offshoreleaks.icij.org/pages/faq",
+        "text": "Document ID: doc025 Title: Offshore Records: Cautions and Verification ICIJ's Offshore Leaks Database is a searchable collection of information drawn from several journalistic investigations. The database is not a complete registry of all offshore entities and does not expose every underlying source document. Some information may be incomplete, duplicated, outdated or changed over time. ICIJ cautions that legitimate uses exist for offshore companies and trusts. Inclusion in the database is not intended to imply that a person or entity engaged in illegal or improper conduct"
+    },
+    {
+        "chunk_id": "doc025_chunk_1",
+        "document_id": "doc025",
+        "document_name": "Offshore Records: Cautions and Verification",
+        "document_type": "verification_cautions",
+        "reference_date": "2022-05-03",
+        "source_urls": "https://offshoreleaks.icij.org/pages/about | https://offshoreleaks.icij.org/pages/faq",
+        "text": ". Names may be identical or similar, so identity should be checked using additional identifying information such as addresses or other attributes. A database connection is a lead, not a conclusion. Responsible interpretation requires checking the entity, role, source investigation, dates and supporting reporting. For a RAG system, this means answers should preserve qualifiers, cite the relevant document and avoid inferring guilt from a name match or offshore association. Sources: - ICIJ Offshore Leaks Database, About: https://offshoreleaks.icij.org/pages/about - ICIJ Offshore Leaks Database, FAQ: https://offshoreleaks.icij.org/pages/faq"
+    }
+]
