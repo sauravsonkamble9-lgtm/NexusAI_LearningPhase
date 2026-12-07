@@ -3,7 +3,10 @@ import streamlit as st
 import requests
 
 
-st.set_page_config(page_title="NexusAI Research Assistant", page_icon="📄")
+st.set_page_config(
+    page_title="NexusAI Research Assistant",
+    page_icon="📄"
+)
 
 st.title("NexusAI Research Assistant")
 st.write("Ask questions about the Panama Papers documents.")
@@ -41,7 +44,7 @@ if st.button("Ask"):
                         "top_k": top_k,
                         "strategy": strategy
                     },
-                    timeout=120
+                    timeout=180
                 )
 
                 if response.status_code == 200:
@@ -61,22 +64,26 @@ if st.button("Ask"):
                     st.subheader("Retrieved evidence")
 
                     for i, item in enumerate(data["evidence"]):
-                        with st.expander(
-                            f"{i + 1}. {item.get('title') or 'Document'}"
-                        ):
+                        title = item.get("title") or "Document"
+
+                        with st.expander(f"{i + 1}. {title}"):
                             st.write("Document ID:", item.get("document_id"))
                             st.write("Chunk ID:", item.get("chunk_id"))
+                            st.write("Document type:", item.get("document_type"))
+                            st.write("Reference date:", item.get("reference_date"))
+
+                            st.write("Retrieved text:")
                             st.write(item["text"])
 
-                            st.write(
-                                "Rerank score:",
-                                round(item["rerank_score"], 4)
-                            )
+                            score = item.get("rerank_score")
+
+                            if score is not None:
+                                st.write("Rerank score:", round(score, 4))
 
                             urls = item.get("source_urls")
 
                             if urls:
-                                st.write("Source:", urls)
+                                st.write("Source URLs:", urls)
 
                 else:
                     st.error(response.text)
