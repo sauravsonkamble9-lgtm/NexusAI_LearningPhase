@@ -142,3 +142,7 @@ streamlit run app.py
 - Test different chunk sizes and overlap values.
 - Compare retrieval results using the sample benchmark questions.
 - Evaluate how much BM25, query expansion and reranking improve retrieval quality.
+
+
+
+VIDEO LINK -https://drive.google.com/drive/folders/19BlyMATh7GgYxqOJWqIWPSZjvxRt9lN6?usp=sharing
