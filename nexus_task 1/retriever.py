@@ -8,6 +8,7 @@ from rank_bm25 import BM25Okapi
 from sentence_transformers import SentenceTransformer, CrossEncoder
 
 
+
 index = faiss.read_index("vector_store/index.faiss")
 
 with open("vector_store/chunks.json", "r", encoding="utf-8") as f:
@@ -16,6 +17,9 @@ with open("vector_store/chunks.json", "r", encoding="utf-8") as f:
 model = SentenceTransformer("all-MiniLM-L6-v2")
 reranker = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
 
+
+if index.ntotal != len(chunks):
+    raise ValueError("Number of FAISS vectors and chunks do not match")
 
 
 def tokenize(text):
@@ -55,7 +59,7 @@ def semantic_search(query, k):
         results.append({
             "index": int(idx),
             "text": chunks[idx]["text"],
-            "metadata": chunks[idx]["metadata"],
+            "metadata": chunks[idx],
             "score": float(scores[0][i])
         })
 
@@ -75,7 +79,7 @@ def keyword_search(query, k):
         results.append({
             "index": int(idx),
             "text": chunks[idx]["text"],
-            "metadata": chunks[idx]["metadata"],
+            "metadata": chunks[idx],
             "score": float(scores[idx])
         })
 
@@ -119,8 +123,8 @@ def combine_results(semantic_results, keyword_results):
 
 
 
-def rerank_results(query, results, top_k):
-    if len(results) == 0:
+def rerank_results(query, results, k):
+    if not results:
         return []
 
     pairs = []
@@ -135,12 +139,12 @@ def rerank_results(query, results, top_k):
 
     results.sort(key=lambda x: x["rerank_score"], reverse=True)
 
-    return results[:top_k]
+    return results[:k]
 
 
 
 def search(query, queries=None, k=5, strategy="hybrid"):
-    if queries is None or len(queries) == 0:
+    if not queries:
         queries = [query]
 
     candidates = {}
@@ -152,58 +156,36 @@ def search(query, queries=None, k=5, strategy="hybrid"):
         if strategy == "semantic":
             results = semantic_search(q, search_k)
 
-            for rank, result in enumerate(results):
-                idx = result["index"]
-
-                if idx not in candidates:
-                    candidates[idx] = {
-                        "index": idx,
-                        "text": result["text"],
-                        "metadata": result["metadata"],
-                        "rrf_score": 0
-                    }
-
-                candidates[idx]["rrf_score"] += 1 / (60 + rank + 1)
-
         elif strategy == "keyword":
             results = keyword_search(q, search_k)
-
-            for rank, result in enumerate(results):
-                idx = result["index"]
-
-                if idx not in candidates:
-                    candidates[idx] = {
-                        "index": idx,
-                        "text": result["text"],
-                        "metadata": result["metadata"],
-                        "rrf_score": 0
-                    }
-
-                candidates[idx]["rrf_score"] += 1 / (60 + rank + 1)
 
         else:
             semantic_results = semantic_search(q, search_k)
             keyword_results = keyword_search(q, search_k)
 
-            results = combine_results(semantic_results, keyword_results)
+            results = combine_results(
+                semantic_results,
+                keyword_results
+            )
 
-            for result in results:
-                idx = result["index"]
+        
+        for rank, result in enumerate(results):
+            idx = result["index"]
 
-                if idx not in candidates:
-                    candidates[idx] = {
-                        "index": idx,
-                        "text": result["text"],
-                        "metadata": result["metadata"],
-                        "rrf_score": 0
-                    }
+            if idx not in candidates:
+                candidates[idx] = {
+                    "index": idx,
+                    "text": result["text"],
+                    "metadata": result["metadata"],
+                    "rrf_score": 0
+                }
 
-                candidates[idx]["rrf_score"] += result["rrf_score"]
+            candidates[idx]["rrf_score"] += 1 / (60 + rank + 1)
 
     results = list(candidates.values())
     results.sort(key=lambda x: x["rrf_score"], reverse=True)
 
-   
+    
     final_results = rerank_results(query, results, k)
 
     return final_results
