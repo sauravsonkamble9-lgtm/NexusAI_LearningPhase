@@ -24,8 +24,8 @@ The dataset contains 25 documents, along with metadata and sample questions.
 1. Documents are read and their text is extracted.
 2. The text is cleaned and divided into smaller chunks.
 3. Each chunk is converted into an embedding using Sentence Transformers.
-4. The embeddings are stored in FAISS along with the chunk text and metadata.
-5. When a user asks a question, the system generates a few alternate search queries using Gemini.
+4. The embeddings are stored in FAISS. The chunk text and its metadata are saved in a JSON file.
+5. When a user asks a question, the system generates alternate search queries using Gemini.
 6. It searches using both semantic search and BM25 keyword search.
 7. Reciprocal Rank Fusion combines the results from both searches.
 8. A CrossEncoder reranks the retrieved chunks based on how relevant they are to the original question.
@@ -57,6 +57,21 @@ After retrieval, a CrossEncoder checks the question and each retrieved chunk tog
 - `backend.py` - FastAPI backend. Handles questions, query expansion, retrieval and Gemini answer generation.
 - `app.py` - Streamlit interface where users can ask questions and inspect retrieved evidence.
 - `vector_store/` - Contains the saved FAISS index and chunk data.
+
+## How chunks are stored
+
+Each chunk is stored as a separate dictionary in `chunks.json`.
+
+The text and metadata are stored together. The metadata includes:
+
+- `chunk_id`
+- `document_id`
+- `document_name`
+- `document_type`
+- `reference_date`
+- `source_urls`
+
+This helps us identify which document a retrieved chunk came from.
 
 ## Some design choices
 
@@ -94,10 +109,10 @@ pip install -r requirements.txt
 
 Make sure the document ingestion step has been run and the `vector_store` folder contains `index.faiss` and `chunks.json`.
 
-Set the Gemini API key:
+Create a `.env` file in the project folder:
 
-```bash
-export GEMINI_API_KEY="your_api_key"
+```env
+GEMINI_API_KEY=your_api_key
 ```
 
 Start the backend:
@@ -111,8 +126,6 @@ Open another terminal and start the frontend:
 ```bash
 streamlit run app.py
 ```
-
-The Streamlit page can then be opened in the browser.
 
 ## Things to keep in mind
 
