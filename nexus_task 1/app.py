@@ -3,56 +3,89 @@ import streamlit as st
 import requests
 
 
-st.title("NexusAI - Research Assistant")
+st.set_page_config(page_title="NexusAI Research Assistant", page_icon="📄")
 
-st.write("Ask questions about the panama papers documents.")
+st.title("NexusAI Research Assistant")
+st.write("Ask questions about the Panama Papers documents.")
 
-question = st.text_area("Enter your qustion")
+question = st.text_area("Enter your question")
 
-if st.button("Submit"):
+col1, col2 = st.columns(2)
 
-    if question.strip() == "":
+with col1:
+    strategy = st.selectbox(
+        "Retrieval method",
+        ["hybrid", "semantic", "keyword"]
+    )
+
+with col2:
+    top_k = st.selectbox(
+        "Number of chunks",
+        [3, 5, 7, 10, 15],
+        index=1
+    )
+
+
+if st.button("Ask"):
+    if not question.strip():
         st.warning("Please enter a question.")
 
     else:
+        with st.spinner("Searching documents and generating answer..."):
 
-        try:
-            response = requests.post(
-                "http://127.0.0.1:8000/ask",
-                json={"question": question}
-            )
+            try:
+                response = requests.post(
+                    "http://127.0.0.1:8000/ask",
+                    json={
+                        "question": question,
+                        "top_k": top_k,
+                        "strategy": strategy
+                    },
+                    timeout=120
+                )
 
-            if response.status_code == 200:
+                if response.status_code == 200:
+                    data = response.json()
 
-                data = response.json()
+                    st.subheader("Answer")
+                    st.write(data["answer"])
 
-                st.subheader("Answer")
-                st.write(data["answer"])
+                    st.subheader("Search details")
+                    st.write("Retrieval method:", data["strategy"])
+                    st.write("Top K:", data["top_k"])
 
-                st.subheader("Retrieved Evidence")
+                    with st.expander("Expanded search queries"):
+                        for query in data["queries"]:
+                            st.write("- ", query)
 
-                for item in data["evidence"]:
+                    st.subheader("Retrieved evidence")
 
-                    with st.expander(
-                        item["title"]+" (" + item["document_id"] + ")"):
+                    for i, item in enumerate(data["evidence"]):
+                        with st.expander(
+                            f"{i + 1}. {item.get('title') or 'Document'}"
+                        ):
+                            st.write("Document ID:", item.get("document_id"))
+                            st.write("Chunk ID:", item.get("chunk_id"))
+                            st.write(item["text"])
 
-                        st.write("Chunk ID:", item["chunk_id"])
-                        st.write("Similarity Score:", round(item["score"], 3))
+                            st.write(
+                                "Rerank score:",
+                                round(item["rerank_score"], 4)
+                            )
 
-                        st.write("Retrieved Passage:")
-                        st.write(item["text"])
+                            urls = item.get("source_urls")
 
-                        st.write("Sources:")
+                            if urls:
+                                st.write("Source:", urls)
 
-                        urls = item["source_urls"].split(" | ")
+                else:
+                    st.error(response.text)
 
-                        for url in urls:
+            except requests.exceptions.ConnectionError:
+                st.error("Could not connect to FastAPI. Start the backend first.")
 
-                            if url.strip() != "":
-                                st.markdown("- [" + url + "](" + url + ")")
+            except requests.exceptions.Timeout:
+                st.error("The request took too long. Try again.")
 
-            else:
-                st.error(response.text)
-
-        except requests.exceptions.ConnectionError:
-            st.error("Could not connect to the backend. Start FastAPI first.")
+            except Exception as e:
+                st.error(str(e))
