@@ -1,5 +1,7 @@
 
 import os
+from dotenv import load_dotenv
+
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from google import genai
@@ -7,14 +9,16 @@ from google import genai
 from retriever import search
 
 
-app = FastAPI()
+load_dotenv()
 
-api_key = os.getenv("GEMINI_API_KEY")
+api_key = os.getenv("gemini_key")
 
 if not api_key:
-    raise ValueError("GEMINI_API_KEY is not set")
+    raise ValueError("GEMINI_API_KEY is not set in .env")
 
 client = genai.Client(api_key=api_key)
+
+app = FastAPI()
 
 
 class Question(BaseModel):
@@ -23,11 +27,12 @@ class Question(BaseModel):
     strategy: str = "hybrid"
 
 
+
 def expand_query(question):
     prompt = f"""
-    Give 3 different search queries for the following question.
-    They should help retrieve relevant information from documents.
-    Keep the meaning the same.
+    Generate 3 alternate search queries for the question below.
+    They should help find relevant information in a document collection.
+    Keep the original meaning.
     Do not answer the question.
 
     Question: {question}
@@ -41,21 +46,18 @@ def expand_query(question):
             contents=prompt
         )
 
-        text = response.text.strip()
         queries = []
 
-        for line in text.split("\n"):
+        for line in response.text.strip().split("\n"):
             line = line.strip()
+            line = line.lstrip("0123456789.-) ").strip()
 
             if line:
-                line = line.lstrip("0123456789.-) ")
-                if line:
-                    queries.append(line)
+                queries.append(line)
 
         return [question] + queries[:3]
 
     except Exception:
-        
         return [question]
 
 
@@ -66,11 +68,13 @@ def home():
 
 @app.post("/ask")
 def ask(data: Question):
-
     question = data.question.strip()
 
     if not question:
-        raise HTTPException(status_code=400, detail="Question cannot be empty")
+        raise HTTPException(
+            status_code=400,
+            detail="Question cannot be empty"
+        )
 
     if data.top_k < 1 or data.top_k > 15:
         raise HTTPException(
@@ -81,13 +85,13 @@ def ask(data: Question):
     if data.strategy not in ["hybrid", "semantic", "keyword"]:
         raise HTTPException(
             status_code=400,
-            detail="Strategy must be hybrid, semantic or keyword"
+            detail="Invalid retrieval strategy"
         )
 
-   
+
     queries = expand_query(question)
 
-    
+ 
     try:
         results = search(
             question,
@@ -95,30 +99,33 @@ def ask(data: Question):
             k=data.top_k,
             strategy=data.strategy
         )
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
 
-    if len(results) == 0:
+    except Exception as e:
+        raise HTTPException(
+            status_code=500,
+            detail=str(e)
+        )
+
+    if not results:
         return {
             "answer": "I could not find relevant information in the documents.",
             "evidence": [],
             "queries": queries
         }
 
-    
     context = ""
 
     for i, result in enumerate(results):
         metadata = result["metadata"]
 
         context += f"""
-        Chunk {i + 1}
-        Document ID: {metadata.get('document_id', 'Unknown')}
-        Chunk ID: {metadata.get('chunk_id', 'Unknown')}
-        Title: {metadata.get('title', 'Unknown')}
-        Text: {result['text']}
+Chunk {i + 1}
+Document ID: {metadata.get('document_id', 'Unknown')}
+Chunk ID: {metadata.get('chunk_id', 'Unknown')}
+Document name: {metadata.get('document_name', 'Unknown')}
+Text: {result['text']}
 
-        """
+"""
 
     prompt = f"""
     You are a research assistant answering questions using the provided documents.
@@ -127,12 +134,12 @@ def ask(data: Question):
 
     Rules:
     1. Do not use outside knowledge.
-    2. If the context does not contain enough information, clearly say that the documents do not provide enough information.
+    2. If the context does not contain enough information, clearly say so.
     3. If the question is ambiguous, mention what is unclear.
     4. Mention the document ID and chunk ID when using information from a source.
     5. Do not present allegations as proven facts.
     6. Do not make up facts or sources.
-    7. Give a clear answer instead of repeating the context.
+    7. Give a clear answer.
 
     Context:
     {context}
@@ -150,9 +157,11 @@ def ask(data: Question):
         answer = response.text
 
     except Exception as e:
-        raise HTTPException(status_code=500, detail=f"Gemini error: {str(e)}")
+        raise HTTPException(
+            status_code=500,
+            detail=f"Gemini error: {str(e)}"
+        )
 
-  
     evidence = []
 
     for result in results:
@@ -162,7 +171,9 @@ def ask(data: Question):
             "text": result["text"],
             "document_id": metadata.get("document_id"),
             "chunk_id": metadata.get("chunk_id"),
-            "title": metadata.get("title"),
+            "title": metadata.get("document_name"),
+            "document_type": metadata.get("document_type"),
+            "reference_date": metadata.get("reference_date"),
             "source_urls": metadata.get("source_urls"),
             "rerank_score": result.get("rerank_score")
         })
