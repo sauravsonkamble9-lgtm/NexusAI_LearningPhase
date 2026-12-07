@@ -9,3 +9,5 @@ streamlit
 fastapi
 uvicorn
 requests
+rank-bm25
+sentence-transformers
