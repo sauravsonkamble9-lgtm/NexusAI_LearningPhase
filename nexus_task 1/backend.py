@@ -88,10 +88,9 @@ def ask(data: Question):
             detail="Invalid retrieval strategy"
         )
 
-
     queries = expand_query(question)
 
- 
+
     try:
         results = search(
             question,
@@ -162,6 +161,7 @@ Text: {result['text']}
             detail=f"Gemini error: {str(e)}"
         )
 
+    
     evidence = []
 
     for result in results:
